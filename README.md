@@ -1,8 +1,8 @@
 # Rubik's Cube Solver — make.fun bounty `rubiks-cube-solver-01-run-20261206`
 
 [![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
-[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/CheezyIcons/OWNER/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
-[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/CheezyIcons/OWNER/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/CheezyIcons/rubiks-cube-solver-20261207/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/CheezyIcons/rubiks-cube-solver-20261207/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
 
 Bounty: https://make.fun/bounty/rubiks-cube-solver-01-run-20261206
 
